@@ -1,0 +1,224 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="A special surprise for my princess ❤️" />
+
+  <title>Mrs Mine ❤️</title>
+
+  <!-- ✅ Preconnect MUST come before the font href -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Dancing+Script:wght@700&family=Poppins:wght@300;400;600&display=swap"
+    rel="stylesheet"
+  />
+
+  <link rel="stylesheet" href="style.css" />
+
+</head>
+
+<body>
+
+  <!-- ================================
+       LOADING SCREEN
+  ================================= -->
+  <div id="loader">
+
+    <div class="loader-content">
+
+      <h1>❤️</h1>
+
+      <h2>For My Princess</h2>
+
+      <p>Preparing something special...</p>
+
+      <div class="loading-bar">
+        <div class="loading-fill"></div>
+      </div>
+
+    </div>
+
+  </div>
+
+
+  <!-- ================================
+       MAIN APP WRAPPER
+  ================================= -->
+  <div id="main">
+
+    <!-- Background -->
+    <div id="stars"></div>
+    <div id="moon"></div>
+
+    <!-- ================================
+         LANDING / START SCREEN
+    ================================= -->
+    <div class="content">
+
+      <h1>For You, My Love ❤️</h1>
+
+      <p>A little surprise made with love...</p>
+
+      <button id="startBtn">
+        Open My Letter 💌
+      </button>
+
+    </div>
+
+
+    <!-- ================================
+         ENVELOPE SCENE
+    ================================= -->
+    <div id="envelopeScene">
+
+      <div id="envelope">
+
+        <div class="envelope-top"></div>
+
+        <div class="envelope-body">❤️</div>
+
+      </div>
+
+      <p id="tapText">Tap the envelope 💌</p>
+
+      <!-- Hidden Letter (shown after envelope opens) -->
+      <div id="letter">
+
+        <h1>My Princess ❤️</h1>
+
+        <p id="letterText"></p>
+
+        <button id="nextBtn">
+          Continue ❤️
+        </button>
+
+      </div>
+
+    </div>
+
+
+    <!-- ================================
+         STORY PAGE
+    ================================= -->
+    <div id="storyPage">
+
+      <div class="storyCard">
+
+        <h1>❤️ Our Story ❤️</h1>
+
+        <!-- ✅ alt + onerror fallback if image missing -->
+        <div class="photo">
+          <img
+            src="C:\Users\PCsale2\Documents\Mrs Mine V3\assets\Images\IMG-20260621-WA0047.jpg"
+            alt="My Princess"
+            loading="lazy"
+            onerror="this.style.display='none';
+                     this.parentElement.innerHTML='🌸';"
+          />
+        </div>
+
+        <p>
+          I haven't met you...
+          <br><br>
+          Yet somehow,
+          <br>
+          you already feel like home.
+        </p>
+
+        <button id="storyNext">
+          Continue ❤️
+        </button>
+
+      </div>
+
+    </div>
+
+
+    <!-- ================================
+         DISTANCE PAGE
+    ================================= -->
+    <div id="distancePage">
+
+      <div class="distanceCard">
+
+        <h1>🌍 Distance Can't Stop Us ❤️</h1>
+
+        <p class="distanceText">
+          Distance is measured by maps...
+          <br><br>
+          Never by hearts ❤️
+        </p>
+
+        <h2>⏳ Until We Meet</h2>
+
+        <div id="countdown"></div>
+
+        <button id="promiseBtn">
+          Our Promise ❤️
+        </button>
+
+      </div>
+
+    </div>
+
+
+    <!-- ================================
+         PROMISE PAGE
+    ================================= -->
+    <div id="promisePage">
+
+      <div class="promiseCard">
+
+        <span class="ring">💍</span>
+
+        <h1>Mrs Mine ❤️</h1>
+
+        <p>
+          Distance only tests two hearts
+          that are meant to meet.
+          <br><br>
+          No matter how many miles separate us,
+          I'll always choose you.
+        </p>
+
+        <button id="finalBtn">
+          Make Me Smile ❤️
+        </button>
+
+      </div>
+
+    </div>
+
+
+    <!-- ================================
+         FINAL PAGE
+    ================================= -->
+    <div id="finalPage">
+
+      <div id="finalStars"></div>
+
+      <div class="finalContent">
+
+        <h1 id="finalTitle"></h1>
+
+        <p id="finalMessage"></p>
+
+        <h2 id="signature"></h2>
+
+      </div>
+
+    </div>
+
+
+  </div><!-- end #main -->
+
+
+  <script src="script.js"></script>
+
+</body>
+
+</html>
